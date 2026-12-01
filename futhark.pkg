@@ -1,7 +1,7 @@
 package github.com/diku-dk/containers/
 
 require {
-  github.com/diku-dk/sorts 0.7.3 #a473651d67d8ed0fafcea315f0226676721e2bdf
-  github.com/diku-dk/cpprandom 1.5.0 #ec96adc06f7a91040b2c1f7f9fdc56b9b2e9f3a3
+  github.com/diku-dk/sorts 0.7.3 #b2b6f8803d36650cdc08bcd68432005915bb8e57
+  github.com/diku-dk/cpprandom 1.5.0 #7adf89b6260747c6bb57d02b6c91c703218d07c7
   github.com/diku-dk/segmented 0.5.3 #c96450f95a1e43e0906366a1dab45cb18220a643
 }
